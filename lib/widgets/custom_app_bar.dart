@@ -42,6 +42,13 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
             icon: const Icon(Icons.chat_bubble_outline, color: Colors.white),
             onPressed: () {},
           ),
+          IconButton(
+            icon: const Icon(Icons.help_outline, color: Colors.white),
+            tooltip: 'Panduan Gesture',
+            onPressed: () {
+              Navigator.pushNamed(context, '/gesture-guide');
+            },
+          ),
         ],
       ),
     );
